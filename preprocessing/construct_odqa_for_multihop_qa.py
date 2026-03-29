@@ -19,20 +19,22 @@ except LookupError:
     print("Downloading 'punkt_tab' tokenizer...")
     nltk.download('punkt_tab')
 
+DATA_ROOT = "/home/jeremy/datasets"
+
 LOAD_DATA_FOLDER = {
-    "hotpotqa": "/nfs/common/data/hotpotqa/raw_data", 
-    "2wikimultihopqa": "/nfs/common/data/2wikimultihopqa/raw_data", 
-    "musique": "/nfs/common/data/musique/raw_data", 
-    "webqa": "/nfs/common/data/webqa/raw_data", 
-    "bamboogle": "/nfs/common/data/bamboogle/raw_data", 
+    "hotpotqa": os.path.join(DATA_ROOT, "hotpotqa"),
+    "2wikimultihopqa": os.path.join(DATA_ROOT, "2wikimultihopqa"),
+    "musique": os.path.join(DATA_ROOT, "musique"),
+    "webqa": os.path.join(DATA_ROOT, "webqa"),
+    "bamboogle": os.path.join(DATA_ROOT, "bamboogle"),
 }
 
 SAVE_DATA_FOLDER = {
-    "hotpotqa": "/nfs/common/data/hotpotqa/open_domain_data", 
-    "2wikimultihopqa": "/nfs/common/data/2wikimultihopqa/open_domain_data", 
-    "musique": "/nfs/common/data/musique/open_domain_data", 
-    "webqa": "/nfs/common/data/webqa/open_domain_data", 
-    "bamboogle": "/nfs/common/data/bamboogle/open_domain_data", 
+    "hotpotqa": os.path.join(DATA_ROOT, "hotpotqa", "open_domain_data"),
+    "2wikimultihopqa": os.path.join(DATA_ROOT, "2wikimultihopqa", "open_domain_data"),
+    "musique": os.path.join(DATA_ROOT, "musique", "open_domain_data"),
+    "webqa": os.path.join(DATA_ROOT, "webqa", "open_domain_data"),
+    "bamboogle": os.path.join(DATA_ROOT, "bamboogle", "open_domain_data"),
 }
 
 def setup_parser():

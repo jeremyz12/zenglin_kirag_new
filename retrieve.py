@@ -162,7 +162,7 @@ if __name__ == "__main__":
 
     # 加载query的数据
     logger.info(f"loading query data from {args.query_file} ...")
-    questions = load_json(args.query_file)[:5]
+    questions = load_json(args.query_file)
 
     # retrieve
     retrieval_results = retrieve(

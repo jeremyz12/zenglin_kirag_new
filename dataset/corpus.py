@@ -1,3 +1,4 @@
+import os
 import pickle
 import string 
 import logging
@@ -7,11 +8,13 @@ from utils.utils import load_json
 
 logger = logging.getLogger(__name__)
 
+DATA_ROOT = "/home/jeremy/datasets"
+
 CORPUS_PATH = {
-    "wikipedia": "/nfs/common/data/wikipedia/psgs_w100.tsv",
-    "hotpotqa": "/nfs/common/data/hotpotqa/open_domain_data/corpus.json", 
-    "2wikimultihopqa": "/nfs/common/data/2wikimultihopqa/open_domain_data/corpus.json", 
-    "musique": "/nfs/common/data/musique/open_domain_data/corpus.json"
+    "wikipedia": os.path.join(DATA_ROOT, "wikipedia", "psgs_w100.tsv"),
+    "hotpotqa": os.path.join(DATA_ROOT, "hotpotqa", "open_domain_data", "corpus.json"),
+    "2wikimultihopqa": os.path.join(DATA_ROOT, "2wikimultihopqa", "open_domain_data", "corpus.json"),
+    "musique": os.path.join(DATA_ROOT, "musique", "open_domain_data", "corpus.json"),
 }
 
 def load_psg_data(path):
